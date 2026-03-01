@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kanish's Restaurant</title>
+
+<style>
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #fff8f0;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  background: #d35400;
+  color: white;
+  text-align: center;
+  padding: 1.2rem;
+}
+
+header h1 {
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+/* NAV */
+nav {
+  background: #e67e22;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 0.8rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #f7dc6f;
+}
+
+/* HERO */
+.hero {
+  background: url("https://images.unsplash.com/photo-1555992336-03a23c1c1a3c?auto=format&fit=crop&w=1400&q=80") center/cover;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.hero h2 {
+  background: rgba(0,0,0,0.5);
+  padding: 1rem 2rem;
+  border-radius: 8px;
+}
+
+/* MAIN */
+main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem 1rem;
+}
+
+section {
+  margin-bottom: 3rem;
+}
+
+/* MENU */
+.menu-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.menu-item {
+  background: white;
+  border-radius: 10px;
+  width: 260px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+}
+
+.menu-item img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.menu-item h4 {
+  color: #d35400;
+  margin: 0.6rem 0 0.3rem;
+}
+
+.menu-item p {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.4rem;
+  background: #d35400;
+  color: white;
+  border-radius: 25px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #e67e22;
+}
+
+/* CONTACT */
+#contact {
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  background: #d35400;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .menu-item {
+    width: 90%;
+  }
+
+  .hero {
+    height: 220px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>KANISH'S RESTAURANT</h1>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#menu">Menu</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<center>
+    <h2>Welcome to Kanish's Restaurant</h2>
+    <p>Enjoy a delightful dining experience with fresh ingredients and classic recipes crafted with love.</p>
+</center>
+
+<section class="hero" id="home">
+  <h2>Delicious Food • Cozy Ambience • Fresh Ingredients</h2>
+</section>
+
+<section id="menu">
+  <h2 style="text-align:center;color:#d35400;">Our Signature Dishes</h2>
+
+  <div class="menu-items">
+
+    <!-- ITEM 1 -->
+    <div class="menu-item">
+      <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=400&q=80" alt="Grilled Chicken">
+      <h4>Grilled Chicken</h4>
+      <p>Juicy grilled chicken served with garlic sauce and veggies.</p>
+    </div>
+
+    <!-- ITEM 2 -->
+    <div class="menu-item">
+      <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=400&q=80" alt="Vegan Salad">
+      <h4>Vegan Salad</h4>
+      <p>Fresh organic vegetables with lemon olive dressing.</p>
+    </div>
+
+    <!-- ITEM 3 -->
+    <div class="menu-item">
+      <img src="https://images.unsplash.com/photo-1642099716203-634d41ded699?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8Y2hpY2tlbiUyMGFuZCUyMHZlZyUyMHBpemElMjBpbWFnZXxlbnwwfHwwfHx8MA%3D%3D" alt="Chicken and Veg Pizza">
+      <h4>Chicken & Veg Pizza</h4>
+      <p>Loaded pizza with chicken, capsicum, olives and cheese.</p>
+    </div>
+
+    <!-- ITEM 4 -->
+    <div class="menu-item">
+      <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=400&q=80" alt="Chocolate Lava Cake">
+      <h4>Chocolate Lava Cake</h4>
+      <p>Warm chocolate cake with molten center and ice cream.</p>
+    </div>
+
+  </div>
+
+  <div style="text-align:center;">
+    <a href="#" class="btn">View Full Menu</a>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 style="color:#d35400;">Contact Us</h2>
+  <p>123 Food Street, Flavor Town</p>
+  <p>Phone: 9876543210</p>
+  <p>Email: info@kanishresto.com</p>
+  <a href="mailto:info@kanishresto.com" class="btn">Get in Touch</a>
+</section>
+
+
+
+<footer>
+  © 2025 Kanish's Restaurant. All rights reserved.
+  <p>Follow us: Instagram | Facebook | WhatsApp</p>
+</footer>
+
+</body>
+</html>

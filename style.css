@@ -1,0 +1,174 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff8f0;
+}
+
+/* HEADER */
+header {
+  background: #d35400;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* NAVIGATION */
+nav {
+  background: #e67e22;
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #f7dc6f;
+}
+
+/* BANNER */
+.banner {
+  text-align: center;
+  padding: 40px;
+  background: url("https://images.unsplash.com/photo-1555992336-03a23c1c1a3c?auto=format&fit=crop&w=1200&q=80") center/cover;
+  color:black;
+}
+
+/* SECTION HEADINGS */
+.featured h2,
+.product-container h2 {
+  text-align: center;
+  color: #d35400;
+}
+
+/* FLEXBOX PRODUCT LAYOUT */
+.product-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* PRODUCT CARD */
+.product {
+  background: white;
+  padding: 15px;
+  width: 200px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px #ccc;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+}
+
+/* PRODUCT IMAGE (REDUCED SIZE) */
+.product img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* PRODUCT TEXT */
+.product h3 {
+  margin: 10px 0 5px;
+  color: #d35400;
+}
+
+.product p {
+  margin: 0;
+  font-weight: bold;
+}
+
+/* CONTACT FORM */
+.contact-form {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+form {
+  background: white;
+  padding: 20px;
+  width: 320px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea {
+  margin-bottom: 10px;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* BUTTON */
+button {
+  background: #d35400;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #e67e22;
+}
+
+/* FOOTER */
+footer {
+  background: #d35400;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .product {
+    width: 45%;
+  }
+}
+
+@media (max-width: 500px) {
+  .product {
+    width: 90%;
+  }
+
+  .banner {
+    padding: 25px;
+  }
+}
+
+#contact {
+  text-align: center;
+}
+
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.4rem;
+  background: #d35400;
+  color: white;
+  border-radius: 25px;
+  font-weight: 600;
+  text-decoration: none;
+}
